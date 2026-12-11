@@ -16,12 +16,13 @@
     },
     "minimum-stability": "dev",
     "require": {
+        "php": ">=8.2",
         "vitexsoftware/abraflexi-bricks": "^1.5",
         "vitexsoftware/ease-bootstrap5-widgets-abraflexi": "^1.4"
     },
     "require-dev": {
         "datatables/datatables": "^1.10",
-        "phpunit/phpunit": "*",
+        "phpunit/phpunit": "^11.5 || ^12.0 || ^13.0",
         "phpstan/phpstan": "*",
         "friendsofphp/php-cs-fixer": "^3.94",
         "ergebnis/composer-normalize": "^2.54",
